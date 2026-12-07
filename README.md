@@ -1,11 +1,13 @@
 # Oh No Harness
 
 [![GitHub release](https://img.shields.io/github/v/release/jcwleo/oh-no-harness?include_prereleases&color=blue)](https://github.com/jcwleo/oh-no-harness/releases)
-[![Status: Stable](https://img.shields.io/badge/status-stable-green.svg)](https://github.com/jcwleo/oh-no-harness/releases)
 [![GitHub stars](https://img.shields.io/github/stars/jcwleo/oh-no-harness?style=flat&color=yellow)](https://github.com/jcwleo/oh-no-harness/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
 **English** | [한국어](README.ko.md)
+
+> [!IMPORTANT]
+> I no longer maintain Oh No Harness. The only harness I maintain now is [omo-opencode2](https://github.com/jcwleo/omo-opencode2).
 
 Your coding agent does not need another runtime. It needs a workflow it can actually read and follow.
 

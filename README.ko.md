@@ -1,11 +1,13 @@
 # Oh No Harness
 
 [![GitHub release](https://img.shields.io/github/v/release/jcwleo/oh-no-harness?include_prereleases&color=blue)](https://github.com/jcwleo/oh-no-harness/releases)
-[![Status: Stable](https://img.shields.io/badge/status-stable-green.svg)](https://github.com/jcwleo/oh-no-harness/releases)
 [![GitHub stars](https://img.shields.io/github/stars/jcwleo/oh-no-harness?style=flat&color=yellow)](https://github.com/jcwleo/oh-no-harness/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
 [English](README.md) | **한국어**
+
+> [!IMPORTANT]
+> 저는 더 이상 Oh No Harness를 관리하지 않습니다. 현재 제가 관리하는 하네스는 [omo-opencode2](https://github.com/jcwleo/omo-opencode2)뿐입니다.
 
 코딩 에이전트에게 또 하나의 런타임은 필요 없습니다. 필요한 건 실제로 읽고 따라갈 수 있는 workflow입니다.
 
